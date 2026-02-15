@@ -1,175 +1,207 @@
-Welcome to the Data-Structures-and-Algorithms-Python wiki!
+Perfect 👌
+Below is a **GitHub Wiki–ready version** of your DSA Master Checklist.
 
-# 📘 DSA MASTER CHECKLIST
+You can:
 
----
-
-# 🧠 1️⃣ ALGORITHM PARADIGMS (Big Ideas)
-
-⬜ Brute Force
-⬜ Divide & Conquer
-⬜ Greedy
-⬜ Dynamic Programming
-⬜ Backtracking
-⬜ Recursion
-⬜ Branch & Bound
+1. Go to your repository
+2. Click **Wiki**
+3. Create new page → `DSA Master Checklist`
+4. Copy & paste everything below
 
 ---
 
-# 🛠 2️⃣ ALGORITHMIC TECHNIQUES (Problem-Solving Tools)
+# 📘 Data Structures & Algorithms – Master Checklist
 
-⬜ Two Pointers
-⬜ Sliding Window
-⬜ Prefix Sum
-⬜ Difference Array
-⬜ Binary Search on Answer
-⬜ Fast & Slow Pointers
-⬜ Monotonic Stack
-⬜ Hashing
-⬜ Frequency Counting
-⬜ In-place Modification
-⬜ Meet in the Middle
-⬜ Bit Manipulation
-⬜ Merge Intervals Pattern
-⬜ Topological Sorting Technique
-⬜ Union-Find (DSU Technique)
+> A structured roadmap for mastering Data Structures & Algorithms using Python.
+>
+> ✔ Learn → ✔ Implement → ✔ Solve Problems → ✔ Revise → ✔ Master
 
 ---
 
-# 🔎 3️⃣ SEARCHING ALGORITHMS
+# 🧠 1️⃣ Algorithm Paradigms (Core Thinking Models)
 
-⬜ Linear Search
-⬜ Binary Search
-⬜ Jump Search
-⬜ Exponential Search
-⬜ Ternary Search
+These define *how* problems are approached.
 
----
-
-# 🔃 4️⃣ SORTING ALGORITHMS
-
-### Basic Sorting
-
-⬜ Bubble Sort
-⬜ Selection Sort
-⬜ Insertion Sort
-
-### Efficient Sorting
-
-⬜ Merge Sort
-⬜ Quick Sort
-⬜ Heap Sort
-
-### Non-Comparison Sorting
-
-⬜ Counting Sort
-⬜ Radix Sort
-⬜ Bucket Sort
+* [ ] Brute Force
+* [ ] Divide & Conquer
+* [ ] Greedy
+* [ ] Dynamic Programming
+* [ ] Backtracking
+* [ ] Recursion
+* [ ] Branch & Bound
 
 ---
 
-# 🗂 5️⃣ DATA STRUCTURES
+# 🛠 2️⃣ Algorithmic Techniques (Problem-Solving Tools)
+
+These are reusable techniques frequently used in coding interviews.
+
+* [ ] Two Pointers
+* [ ] Sliding Window
+* [ ] Prefix Sum
+* [ ] Difference Array
+* [ ] Binary Search on Answer
+* [ ] Fast & Slow Pointers
+* [ ] Monotonic Stack
+* [ ] Hashing
+* [ ] Frequency Counting
+* [ ] In-place Modification
+* [ ] Meet in the Middle
+* [ ] Bit Manipulation
+* [ ] Merge Intervals Pattern
+* [ ] Topological Sorting Technique
+* [ ] Union-Find (DSU Technique)
+
+---
+
+# 🔎 3️⃣ Searching Algorithms
+
+* [ ] Linear Search
+* [ ] Binary Search
+* [ ] Jump Search
+* [ ] Exponential Search
+* [ ] Ternary Search
+
+---
+
+# 🔃 4️⃣ Sorting Algorithms
+
+## Basic Sorting
+
+* [ ] Bubble Sort
+* [ ] Selection Sort
+* [ ] Insertion Sort
+
+## Efficient Sorting
+
+* [ ] Merge Sort
+* [ ] Quick Sort
+* [ ] Heap Sort
+
+## Non-Comparison Sorting
+
+* [ ] Counting Sort
+* [ ] Radix Sort
+* [ ] Bucket Sort
+
+---
+
+# 🗂 5️⃣ Data Structures
 
 ## Linear Structures
 
-⬜ Array
-⬜ String
-⬜ Linked List (SLL, DLL)
-⬜ Stack
-⬜ Queue
-⬜ Deque
+* [ ] Array
+* [ ] String
+* [ ] Linked List (SLL, DLL)
+* [ ] Stack
+* [ ] Queue
+* [ ] Deque
 
-## Hash-Based
+## Hash-Based Structures
 
-⬜ HashMap
-⬜ HashSet
+* [ ] HashMap
+* [ ] HashSet
 
-## Tree-Based
+## Tree-Based Structures
 
-⬜ Binary Tree
-⬜ Binary Search Tree
-⬜ AVL Tree
-⬜ Heap (Priority Queue)
-⬜ Trie
-⬜ Segment Tree
-⬜ Fenwick Tree (BIT)
+* [ ] Binary Tree
+* [ ] Binary Search Tree
+* [ ] AVL Tree
+* [ ] Heap (Priority Queue)
+* [ ] Trie
+* [ ] Segment Tree
+* [ ] Fenwick Tree (Binary Indexed Tree)
 
-## Graph-Based
+## Graph-Based Structures
 
-⬜ Graph Representation (Adj List / Matrix)
-⬜ Directed Graph
-⬜ Undirected Graph
-⬜ Weighted Graph
-
----
-
-# 🏷 6️⃣ FAMOUS NAMED ALGORITHMS
-
-## Array / DP
-
-⬜ Kadane’s Algorithm
-⬜ Floyd’s Cycle Detection
-
-## Graph
-
-⬜ BFS
-⬜ DFS
-⬜ Dijkstra’s Algorithm
-⬜ Bellman-Ford
-⬜ Floyd-Warshall
-⬜ Kruskal’s Algorithm
-⬜ Prim’s Algorithm
-
-## String
-
-⬜ KMP Algorithm
-⬜ Rabin-Karp
-⬜ Z-Algorithm
-⬜ Manacher’s Algorithm
+* [ ] Graph Representation (Adjacency List / Matrix)
+* [ ] Directed Graph
+* [ ] Undirected Graph
+* [ ] Weighted Graph
 
 ---
 
-# 📊 7️⃣ DYNAMIC PROGRAMMING PATTERNS
+# 🏷 6️⃣ Famous Named Algorithms
 
-⬜ 1D DP
-⬜ 2D DP
-⬜ 0/1 Knapsack
-⬜ Unbounded Knapsack
-⬜ Longest Common Subsequence
-⬜ Longest Increasing Subsequence
-⬜ Matrix Chain Multiplication
-⬜ DP on Trees
-⬜ Bitmask DP
+## Array / Dynamic Programming
 
----
+* [ ] Kadane’s Algorithm
+* [ ] Floyd’s Cycle Detection
 
-# 🧩 8️⃣ BACKTRACKING PROBLEMS
+## Graph Algorithms
 
-⬜ Subsets
-⬜ Permutations
-⬜ Combination Sum
-⬜ N-Queens
-⬜ Sudoku Solver
-⬜ Word Search
+* [ ] Breadth-First Search (BFS)
+* [ ] Depth-First Search (DFS)
+* [ ] Dijkstra’s Algorithm
+* [ ] Bellman-Ford Algorithm
+* [ ] Floyd-Warshall Algorithm
+* [ ] Kruskal’s Algorithm
+* [ ] Prim’s Algorithm
 
----
+## String Algorithms
 
-# 🚀 9️⃣ ADVANCED (Competitive Level)
-
-⬜ Heavy Light Decomposition
-⬜ Sparse Table
-⬜ Network Flow
-⬜ KMP Optimization
-⬜ Convex Hull
-⬜ Mo’s Algorithm
+* [ ] KMP Algorithm
+* [ ] Rabin-Karp Algorithm
+* [ ] Z-Algorithm
+* [ ] Manacher’s Algorithm
 
 ---
 
-# 🎯 How To Use This Checklist
+# 📊 7️⃣ Dynamic Programming Patterns
 
-Step 1: Learn concept
-Step 2: Implement from scratch
-Step 3: Solve 5–10 problems
-Step 4: Tick ✔️
+* [ ] 1D DP
+* [ ] 2D DP
+* [ ] 0/1 Knapsack
+* [ ] Unbounded Knapsack
+* [ ] Longest Common Subsequence
+* [ ] Longest Increasing Subsequence
+* [ ] Matrix Chain Multiplication
+* [ ] DP on Trees
+* [ ] Bitmask DP
+
+---
+
+# 🧩 8️⃣ Backtracking Problems
+
+* [ ] Subsets
+* [ ] Permutations
+* [ ] Combination Sum
+* [ ] N-Queens
+* [ ] Sudoku Solver
+* [ ] Word Search
+
+---
+
+# 🚀 9️⃣ Advanced Topics (Competitive Level)
+
+* [ ] Heavy Light Decomposition
+* [ ] Sparse Table
+* [ ] Network Flow
+* [ ] KMP Optimization
+* [ ] Convex Hull
+* [ ] Mo’s Algorithm
+
+---
+
+# 🎯 How to Use This Checklist
+
+For each topic:
+
+1. Understand the concept clearly
+2. Implement from scratch (without copying)
+3. Solve 5–10 related problems
+4. Analyze time & space complexity
+5. Revise after 1 week
+6. Mark it complete
+
+---
+
+# 🏁 Progress Tracker
+
+You can track your progress by:
+
+* Updating checkboxes directly in Wiki
+* Maintaining a separate progress page
+* Linking solved problems (LeetCode / CodeStudio / HackerRank)
 
 
