@@ -1,15 +1,3 @@
-Perfect 👌
-Below is a **GitHub Wiki–ready version** of your DSA Master Checklist.
-
-You can:
-
-1. Go to your repository
-2. Click **Wiki**
-3. Create new page → `DSA Master Checklist`
-4. Copy & paste everything below
-
----
-
 # 📘 Data Structures & Algorithms – Master Checklist
 
 > A structured roadmap for mastering Data Structures & Algorithms using Python.
